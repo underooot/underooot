@@ -11,6 +11,7 @@ I interned in data analytics at GrayQuest, an education lending fintech, and wor
 | [Credit Default Prediction](https://github.com/underooot/Credit-Default-Prediction) | Which applicants are likely to default, and how far can a model cut bad loans? | Python, Scikit-learn |
 | [Loan Default Risk Analysis](https://github.com/underooot/Loan-Default-Risk-Analysis-PowerBI) | Which borrowers are likely to default, and how should a lender set limits and rates? | Power BI, Excel |
 | [Synthetic Loan Data with a GAN](https://github.com/underooot/Synthetic-Loan-Data-GAN) | Can a lender share realistic loan data without sharing customer records? | Python, PyTorch (CTGAN) |
+| [Portfolio Risk and Stress Testing](https://github.com/underooot/Portfolio-Risk-GARCH-Stress-Testing) | How much could a portfolio lose in a crisis, and can a model warn early? | Excel, GARCH |
 | [Financial News Sentiment](https://github.com/underooot/Financial-News-Sentiment-Analysis) | Which company news should an analyst read first? | Python, TensorFlow/Keras |
 | [Marketing Channel Budget Optimization](https://github.com/underooot/Marketing-Channel-Budget-Optimization) | How should a $30,000 budget be split across five channels? | Excel Solver, linear programming |
 | [Marketing Mix and Uplift Modelling](https://github.com/underooot/Marketing-Mix-and-Uplift-Modelling) | Which marketing channels are worth what they cost? | Excel, regression |
